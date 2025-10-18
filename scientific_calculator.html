@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الآلة الحاسبة العلمية</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+<style>
+/* ===== الآلة الحاسبة العلمية ===== */
+.scientific-container {
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.scientific-screen {
+    width: 100%;
+    height: 60px;
+    border-radius: 12px;
+    border: 2px solid #4e54c8;
+    margin-bottom: 15px;
+    text-align: right;
+    font-size: 1.5em;
+    padding: 10px;
+    background: #f7f8fc;
+}
+
+.scientific-buttons {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+.scientific-buttons button {
+    padding: 18px;
+    font-size: 1em;
+    border: none;
+    border-radius: 12px;
+    background: #4e54c8;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.scientific-buttons button:hover {
+    background: #3b40a4;
+    transform: scale(1.05);
+}
+
+.scientific-buttons .operator {
+    background: #f39c12;
+}
+
+.scientific-buttons .operator:hover {
+    background: #d78e0c;
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+    <div class="brand-title">منصة الذكاء الاصطناعي</div>
+    <nav class="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="projects.html">المشاريع</a>
+        <a href="tests.html">الاختبارات</a>
+        <a href="awareness.html">التوعية</a>
+        <a href="cybersecurity.html">الأمن السيبراني</a>
+        <a href="scientific_calculator.html" class="active">الآلة العلمية</a>
+    </nav>
+</header>
+
+<section class="scientific-container">
+    <input type="text" class="scientific-screen" id="screen" disabled>
+    <div class="scientific-buttons">
+        <button onclick="press('7')">7</button>
+        <button onclick="press('8')">8</button>
+        <button onclick="press('9')">9</button>
+        <button onclick="press('/') " class="operator">÷</button>
+        <button onclick="clearScreen()" class="operator">C</button>
+
+        <button onclick="press('4')">4</button>
+        <button onclick="press('5')">5</button>
+        <button onclick="press('6')">6</button>
+        <button onclick="press('*') " class="operator">×</button>
+        <button onclick="press('**')">xⁿ</button>
+
+        <button onclick="press('1')">1</button>
+        <button onclick="press('2')">2</button>
+        <button onclick="press('3')">3</button>
+        <button onclick="press('-') " class="operator">-</button>
+        <button onclick="press('Math.sqrt(')" class="operator">√</button>
+
+        <button onclick="press('0')">0</button>
+        <button onclick="press('.')">.</button>
+        <button onclick="press('+') " class="operator">+</button>
+        <button onclick="press('%')" class="operator">%</button>
+        <button onclick="press('Math.sin(')" class="operator">sin</button>
+
+        <button onclick="press('Math.cos(')" class="operator">cos</button>
+        <button onclick="press('Math.tan(')" class="operator">tan</button>
+        <button onclick="press('Math.log(')" class="operator">ln</button>
+        <button onclick="press('Math.PI')" class="operator">π</button>
+        <button onclick="calculate()" class="operator">=</button>
+    </div>
+</section>
+
+<script>
+// ===== وظائف الآلة الحاسبة العلمية =====
+let expression = '';
+
+function press(value) {
+    expression += value;
+    document.getElementById('screen').value = expression;
+}
+
+function clearScreen() {
+    expression = '';
+    document.getElementById('screen').value = '';
+}
+
+function calculate() {
+    try {
+        let result = eval(expression);
+        document.getElementById('screen').value = result;
+        expression = result.toString();
+    } catch {
+        document.getElementById('screen').value = 'خطأ';
+        expression = '';
+    }
+}
+</script>
+
+<footer class="site-footer">
+    جميع الحقوق محفوظة لـ أدهم محمود © 2025
+</footer>
+
+</body>
+</html>

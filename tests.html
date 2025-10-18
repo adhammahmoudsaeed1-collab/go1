@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اختبارات البرمجة - منصة البرمجة الشاملة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-small">AK</div>
+      <div>
+        <div class="brand-title">منصة البرمجة الشاملة</div>
+        <div class="muted small">جميع الحقوق محفوظة لـ أدهم محمود</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="courses.html">الدورات</a>
+      <a href="projects.html">المشاريع</a>
+      <a href="tests.html" class="active">الاختبارات</a>
+        <a href="awareness.html">التوعية</a>
+      <a href="cybersecurity.html">الأمن السيبراني</a>
+        <a href="scientific_calculator.html">الآلة العلمية</a>
+      <a href="contact.html">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>اختبارات البرمجة لكل دورة</h1>
+      <p class="muted">اختبر مهاراتك بعد إكمال كل كورس. إجاباتك ستقيم مباشرة.</p>
+    </section>
+
+    <section class="tests-list grid-courses">
+
+      <div class="course-card">
+        <h3>اختبار HTML</h3>
+        <p>أسئلة حول الوسوم، النصوص، الجداول، والروابط.</p>
+        <button onclick="startTest('html')" class="btn">ابدأ الاختبار</button>
+      </div>
+
+      <div class="course-card">
+        <h3>اختبار CSS</h3>
+        <p>أسئلة حول التنسيق، القوائم، التصميم المتجاوب، والأنيمشن.</p>
+        <button onclick="startTest('css')" class="btn">ابدأ الاختبار</button>
+      </div>
+
+      <div class="course-card">
+        <h3>اختبار JavaScript</h3>
+        <p>أسئلة حول المتغيرات، الدوال، الأحداث، والتعامل مع DOM.</p>
+        <button onclick="startTest('js')" class="btn">ابدأ الاختبار</button>
+      </div>
+
+      <div class="course-card">
+        <h3>اختبار Python</h3>
+        <p>أسئلة حول البرمجة الأساسية، القوائم، الحلقات، والدوال.</p>
+        <button onclick="startTest('python')" class="btn">ابدأ الاختبار</button>
+      </div>
+
+      <div class="course-card">
+        <h3>اختبار PHP & Database</h3>
+        <p>أسئلة حول تطوير المواقع الديناميكية وقواعد البيانات.</p>
+        <button onclick="startTest('php_db')" class="btn">ابدأ الاختبار</button>
+      </div>
+
+    </section>
+
+    <section id="quiz-container" class="card" style="display:none;">
+      <h2 id="quiz-title">اختبار</h2>
+      <div id="quiz-questions"></div>
+      <button id="submit-quiz" class="btn" onclick="submitQuiz()">تقييم الإجابات</button>
+      <p id="quiz-result"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © <span id="fyear"></span> جميع الحقوق محفوظة لـ أدهم محمود
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('fyear').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>كورس PHP من الصفر للاحتراف</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="logo-small">AI</div>
+    <div>
+      <div class="brand-title">منصة الذكاء الاصطناعي للبرمجة</div>
+      <div class="muted small">جميع الحقوق محفوظة لـ أدهم محمود</div>
+    </div>
+  </div>
+  <nav class="nav">
+    <a href="index.html">الرئيسية</a>
+    <a href="courses.html" class="active">الدورات</a>
+    <a href="projects.html">المشاريع</a>
+    <a href="tests.html">الاختبارات</a>
+    <a href="awareness.html">التوعية</a>
+    <a href="cybersecurity.html">الأمن السيبراني</a>
+    <a href="scientific_calculator.html">الآلة العلمية</a>
+    <a href="contact.html">تواصل معنا</a>
+  </nav>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <h1>كورس PHP كامل من الصفر للاحتراف</h1>
+    <p>تعلم لغة PHP لإنشاء مواقع ديناميكية وتطبيقات ويب متقدمة، مع أمثلة عملية وتمارين تفاعلية.</p>
+  </section>
+
+  <section class="course-content">
+
+    <div class="chapter">
+      <h2>1. مقدمة عن PHP</h2>
+      <p>PHP هي لغة برمجة تعمل على الخادم لإنشاء صفحات ويب ديناميكية. تُستخدم لإنشاء المواقع والتطبيقات التفاعلية.</p>
+      <pre>
+&lt;?php
+echo "مرحبا بالعالم!";
+?&gt;
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>2. المتغيرات وأنواع البيانات</h2>
+      <pre>
+$name = "أحمد";       // نص
+$age = 20;             // رقم صحيح
+$height = 1.75;        // رقم عشري
+$is_student = true;    // منطقي
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>3. العمليات والدوال</h2>
+      <pre>
+function greet($person) {
+    echo "مرحبا " . $person . "!";
+}
+
+greet("أحمد");
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>4. الشروط والحلقات</h2>
+      <pre>
+$score = 80;
+
+if($score >= 50){
+    echo "نجحت!";
+}else{
+    echo "لم تنجح";
+}
+
+// حلقة for
+for($i=1; $i<=5; $i++){
+    echo "الرقم: " . $i . "&lt;br&gt;";
+}
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>5. المصفوفات (Arrays)</h2>
+      <pre>
+$fruits = array("تفاح", "موز", "برتقال");
+echo $fruits[0]; // تفاح
+
+// إضافة عنصر
+$fruits[] = "مانجو";
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>6. المصفوفات الترابطية (Associative Arrays)</h2>
+      <pre>
+$student = array(
+    "name" => "أحمد",
+    "age" => 20,
+    "course" => "PHP"
+);
+
+echo $student["name"]; // أحمد
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>7. التعامل مع النماذج (Forms)</h2>
+      <pre>
+&lt;form method="post" action="submit.php"&gt;
+    &lt;label&gt;الاسم:&lt;/label&gt;
+    &lt;input type="text" name="name"&gt;
+    &lt;button type="submit"&gt;إرسال&lt;/button&gt;
+&lt;/form&gt;
+
+// submit.php
+&lt;?php
+$name = $_POST['name'];
+echo "مرحباً " . $name;
+?&gt;
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>8. مشاريع عملية</h2>
+      <p>مشاريع لتطبيق ما تعلمته:</p>
+      <ul>
+        <li>نموذج تسجيل دخول وتسجيل مستخدمين</li>
+        <li>نظام إدارة محتوى بسيط</li>
+        <li>موقع ديناميكي يعرض المقالات من قاعدة بيانات</li>
+        <li>مشاريع متقدمة باستخدام Forms و Arrays</li>
+      </ul>
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  © <span id="fyear"></span> جميع الحقوق محفوظة لـ أدهم محمود
+</footer>
+
+<script>
+document.getElementById('fyear').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

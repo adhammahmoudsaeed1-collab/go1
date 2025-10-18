@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>كورس JavaScript من الصفر للاحتراف</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="logo-small">AI</div>
+    <div>
+      <div class="brand-title">منصة الذكاء الاصطناعي للبرمجة</div>
+      <div class="muted small">جميع الحقوق محفوظة لـ أدهم محمود</div>
+    </div>
+  </div>
+  <nav class="nav">
+    <a href="index.html">الرئيسية</a>
+    <a href="courses.html" class="active">الدورات</a>
+    <a href="projects.html">المشاريع</a>
+    <a href="tests.html">الاختبارات</a>
+    <a href="awareness.html">التوعية</a>
+    <a href="cybersecurity.html">الأمن السيبراني</a>
+        <a href="scientific_calculator.html">الآلة العلمية</a>
+    <a href="contact.html">تواصل معنا</a>
+  </nav>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <h1>كورس JavaScript كامل من الصفر للاحتراف</h1>
+    <p>تعلم لغة JavaScript لإضافة التفاعلية لصفحات الويب، مع أمثلة حية وتمارين عملية من الصفر للاحتراف.</p>
+  </section>
+
+  <section class="course-content">
+
+    <div class="chapter">
+      <h2>1. مقدمة عن JavaScript</h2>
+      <p>JavaScript هي لغة برمجة تستخدم لإضافة تفاعلية إلى صفحات HTML، مثل الأزرار، النماذج، والتحقق من البيانات.</p>
+      <pre>
+&lt;script&gt;
+  alert('مرحبا بالعالم!');
+&lt;/script&gt;
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>2. المتغيرات وأنواع البيانات</h2>
+      <pre>
+let name = 'أحمد';  // نص
+const age = 20;      // رقم
+let isStudent = true; // منطقي
+      </pre>
+      <p>يمكنك استخدام let لتغيير القيمة، وconst للحفاظ على القيمة ثابتة.</p>
+    </div>
+
+    <div class="chapter">
+      <h2>3. العمليات والدوال</h2>
+      <pre>
+function greet(person) {
+  alert('مرحبا ' + person + '!');
+}
+
+greet('أحمد');
+      </pre>
+      <p>الدوال تساعدك على إعادة استخدام الأكواد بسهولة.</p>
+    </div>
+
+    <div class="chapter">
+      <h2>4. الأحداث والتفاعل مع المستخدم</h2>
+      <pre>
+&lt;button onclick="sayHi()"&gt;اضغط هنا&lt;/button&gt;
+
+&lt;script&gt;
+function sayHi() {
+  alert('مرحبا بك!');
+}
+&lt;/script&gt;
+      </pre>
+      <p>الأحداث تجعل الصفحة تتفاعل مع المستخدم عند النقر أو الكتابة.</p>
+    </div>
+
+    <div class="chapter">
+      <h2>5. التحكم في الصفحة DOM</h2>
+      <p>يمكنك تغيير محتوى الصفحة برمجيًا:</p>
+      <pre>
+document.getElementById('demo').innerText = 'تم تغيير النص!';
+      </pre>
+      <p>مثال HTML مرتبط:</p>
+      <pre>
+&lt;p id="demo"&gt;نص تجريبي&lt;/p&gt;
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>6. الحلقات والشروط</h2>
+      <pre>
+for(let i=1; i<=5; i++){
+  console.log('الرقم: ' + i);
+}
+
+let score = 80;
+if(score >= 50){
+  alert('نجحت!');
+}else{
+  alert('لم تنجح');
+}
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>7. المصفوفات والكائنات</h2>
+      <pre>
+let fruits = ['تفاح', 'موز', 'برتقال'];
+console.log(fruits[0]); // تفاح
+
+let student = {
+  name: 'أحمد',
+  age: 20,
+  course: 'HTML'
+};
+console.log(student.name); // أحمد
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>8. مشاريع عملية</h2>
+      <p>مشاريع لتطبيق ما تعلمته:</p>
+      <ul>
+        <li>آلة حاسبة بسيطة</li>
+        <li>قائمة مهام To-Do List</li>
+        <li>تغيير محتوى الصفحة بشكل ديناميكي</li>
+        <li>نموذج تفاعلي يتحقق من البيانات قبل الإرسال</li>
+      </ul>
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  © <span id="fyear"></span> جميع الحقوق محفوظة لـ أدهم محمود
+</footer>
+
+<script>
+document.getElementById('fyear').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

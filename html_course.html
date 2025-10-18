@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>كورس HTML من الصفر للاحتراف</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="logo-small">AI</div>
+    <div>
+      <div class="brand-title">منصة الذكاء الاصطناعي للبرمجة</div>
+      <div class="muted small">جميع الحقوق محفوظة لـ أدهم محمود</div>
+    </div>
+  </div>
+  <nav class="nav">
+    <a href="index.html">الرئيسية</a>
+    <a href="courses.html" class="active">الدورات</a>
+    <a href="projects.html">المشاريع</a>
+    <a href="tests.html">الاختبارات</a>
+    <a href="awareness.html">التوعية</a>
+    <a href="cybersecurity.html">الأمن السيبراني</a>
+    <a href="scientific_calculator.html">الآلة العلمية</a>
+    <a href="contact.html">تواصل معنا</a>
+  </nav>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <h1>كورس HTML كامل من الصفر للاحتراف</h1>
+    <p>تعلم لغة HTML لإنشاء صفحات ويب احترافية، مع أمثلة عملية وتمارين حقيقية.</p>
+  </section>
+
+  <section class="course-content">
+
+    <div class="chapter">
+      <h2>1. مقدمة عن HTML</h2>
+      <p>HTML (HyperText Markup Language) هي لغة ترميز تستخدم لإنشاء صفحات الويب وبناء هيكلها. كل صفحة ويب تقريبًا تعتمد على HTML كأساس.</p>
+      <p>مثال أولي:</p>
+      <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;صفحة تجريبية&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;مرحبا بالعالم!&lt;/h1&gt;
+  &lt;p&gt;هذه فقرة تجريبية&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>2. العناصر الأساسية</h2>
+      <p>أهم العناصر الأساسية في HTML:</p>
+      <ul>
+        <li>&lt;h1&gt;…&lt;/h1&gt; للعناوين</li>
+        <li>&lt;p&gt;…&lt;/p&gt; للفقرات</li>
+        <li>&lt;a href="#"&gt;…&lt;/a&gt; للروابط</li>
+        <li>&lt;img src="image.jpg" alt="صورة"&gt; للصور</li>
+        <li>&lt;ul&gt; و &lt;ol&gt; للقوائم</li>
+        <li>&lt;table&gt; للجداول</li>
+      </ul>
+      <p>مثال على رابط وصورة:</p>
+      <pre>
+&lt;a href="https://example.com"&gt;اضغط هنا&lt;/a&gt;
+&lt;img src="photo.jpg" alt="صورة"&gt;
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>3. القوائم والجداول</h2>
+      <p>HTML توفر نوعين من القوائم:</p>
+      <ul>
+        <li>قوائم غير مرتبة: &lt;ul&gt;</li>
+        <li>قوائم مرتبة: &lt;ol&gt;</li>
+      </ul>
+      <p>مثال على قائمة:</p>
+      <pre>
+&lt;ul&gt;
+  &lt;li&gt;العنصر الأول&lt;/li&gt;
+  &lt;li&gt;العنصر الثاني&lt;/li&gt;
+&lt;/ul&gt;
+      </pre>
+      <p>مثال على جدول:</p>
+      <pre>
+&lt;table border="1"&gt;
+  &lt;tr&gt;&lt;th&gt;اسم&lt;/th&gt;&lt;th&gt;العمر&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;أحمد&lt;/td&gt;&lt;td&gt;20&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>4. النماذج (Forms)</h2>
+      <p>النماذج تُستخدم لجمع البيانات من المستخدمين.</p>
+      <pre>
+&lt;form action="/submit" method="post"&gt;
+  &lt;label&gt;الاسم:&lt;/label&gt;
+  &lt;input type="text" name="name"&gt;
+  
+  &lt;label&gt;البريد الإلكتروني:&lt;/label&gt;
+  &lt;input type="email" name="email"&gt;
+
+  &lt;button type="submit"&gt;إرسال&lt;/button&gt;
+&lt;/form&gt;
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>5. الوسوم المتقدمة</h2>
+      <ul>
+        <li>&lt;div&gt; و &lt;span&gt; لتجميع المحتوى</li>
+        <li>Semantic Tags: &lt;header&gt;, &lt;footer&gt;, &lt;article&gt;, &lt;section&gt;</li>
+      </ul>
+    </div>
+
+    <div class="chapter">
+      <h2>6. HTML5 ووسائط متعددة</h2>
+      <p>HTML5 تضيف إمكانية استخدام الفيديو والصوت والرسم على Canvas:</p>
+      <pre>
+&lt;video controls&gt;
+  &lt;source src="video.mp4" type="video/mp4"&gt;
+&lt;/video&gt;
+
+&lt;audio controls&gt;
+  &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+&lt;/audio&gt;
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>7. مشروع عملي: صفحة ويب كاملة</h2>
+      <p>صفحة تحتوي على:</p>
+      <ul>
+        <li>Header و Footer</li>
+        <li>قائمة تنقل</li>
+        <li>3 مقاطع نصية مع صور</li>
+        <li>Footer يحتوي على معلومات الاتصال</li>
+      </ul>
+      <p>يمكنك تجربة كل ما تعلمته لإنشاء الصفحة بنفسك.</p>
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  © <span id="fyear"></span> جميع الحقوق محفوظة لـ أدهم محمود
+</footer>
+
+<script>
+document.getElementById('fyear').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

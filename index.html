@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الصفحة الرئيسية - منصة الذكاء الاصطناعي</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+<style>
+/* ===== تصميم خاص بالصفحة الرئيسية ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background: #f7f8fc;
+    color: #333;
+}
+
+header.topbar {
+    background: linear-gradient(90deg,#4e54c8,#8f94fb);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header .brand-title {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+nav.nav {
+    margin-top: 15px;
+}
+
+nav.nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 1.1em;
+    padding: 8px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav.nav a:hover, nav.nav a.active {
+    background-color: rgba(255,255,255,0.2);
+}
+
+.hero-section {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg,#8f94fb,#4e54c8);
+    color: white;
+}
+
+.hero-section h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.hero-buttons a {
+    text-decoration: none;
+    background: #fff;
+    color: #4e54c8;
+    padding: 12px 25px;
+    margin: 0 10px;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-buttons a:hover {
+    background: #4e54c8;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+/* أقسام الموقع */
+.section-container {
+    max-width: 1200px;
+    margin: 50px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.section-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.section-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.section-card h3 {
+    margin-top: 0;
+    color: #4e54c8;
+}
+
+.section-card p {
+    font-size: 0.95em;
+    margin-bottom: 15px;
+}
+
+.section-card a {
+    display: inline-block;
+    text-decoration: none;
+    background: #4e54c8;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.section-card a:hover {
+    background: #3b40a4;
+}
+
+footer.site-footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 50px;
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+    <div class="brand-title">منصة الذكاء الاصطناعي</div>
+    <nav class="nav">
+        <a href="index.html" class="active">الرئيسية</a>
+        <a href="projects.html">المشاريع</a>
+        <a href="tests.html">الاختبارات</a>
+        <a href="awareness.html">التوعية</a>
+        <a href="cybersecurity.html">الأمن السيبراني</a>
+        <a href="courses.html">الكورسات</a>
+        <a href="scientific_calculator.html">الآلة العلمية</a>
+        <a href="contact.html">تواصل معنا</a>
+    </nav>
+</header>
+
+<section class="hero-section">
+    <h1>مرحبًا بك في منصة الذكاء الاصطناعي</h1>
+    <p>تعلم البرمجة من الصفر حتى الاحتراف، وطور مهاراتك مع أفضل المشاريع والتوعية الأمنية.</p>
+    <div class="hero-buttons">
+        <a href="projects.html">ابدأ بالمشاريع</a>
+        <a href="tests.html">ابدأ بالاختبارات</a>
+    </div>
+</section>
+
+<section class="section-container">
+    <div class="section-card">
+        <h3>المشاريع التطبيقية</h3>
+        <p>تعلم من خلال مشاريع عملية وتطبيقية تشمل HTML، CSS، JavaScript، Python وغيرها.</p>
+        <a href="projects.html">عرض المشاريع</a>
+    </div>
+    <div class="section-card">
+        <h3>اختبارات البرمجة</h3>
+        <p>اختبر مهاراتك وطور قدراتك البرمجية من خلال اختبارات تفاعلية وشاملة.</p>
+        <a href="tests.html">البدء بالاختبارات</a>
+    </div>
+    <div class="section-card">
+        <h3>التوعية الرقمية</h3>
+        <p>تعلم حماية نفسك ومعلوماتك الشخصية وأهمية الأمان أثناء استخدام الإنترنت.</p>
+        <a href="awareness.html">تعرف على التوعية</a>
+    </div>
+    <div class="section-card">
+        <h3>الأمن السيبراني</h3>
+        <p>تعرف على أفضل الممارسات لحماية حساباتك وبياناتك من الهجمات السيبرانية.</p>
+        <a href="cybersecurity.html">تعلم الأمن السيبراني</a>
+    </div>
+</section>
+
+<footer class="site-footer">
+    جميع الحقوق محفوظة لـ أدهم محمود © 2025
+</footer>
+
+</body>
+</html>

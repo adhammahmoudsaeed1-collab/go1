@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>كورس Python من الصفر للاحتراف</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="logo-small">AI</div>
+    <div>
+      <div class="brand-title">منصة الذكاء الاصطناعي للبرمجة</div>
+      <div class="muted small">جميع الحقوق محفوظة لـ أدهم محمود</div>
+    </div>
+  </div>
+  <nav class="nav">
+    <a href="index.html">الرئيسية</a>
+    <a href="courses.html" class="active">الدورات</a>
+    <a href="projects.html">المشاريع</a>
+    <a href="tests.html">الاختبارات</a>
+    <a href="awareness.html">التوعية</a>
+    <a href="cybersecurity.html">الأمن السيبراني</a>
+    <a href="scientific_calculator.html">الآلة العلمية</a>
+    <a href="contact.html">تواصل معنا</a>
+  </nav>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <h1>كورس Python كامل من الصفر للاحتراف</h1>
+    <p>تعلم لغة Python البرمجية لإنشاء برامج وتطبيقات احترافية، مع أمثلة عملية وتمارين تفاعلية.</p>
+  </section>
+
+  <section class="course-content">
+
+    <div class="chapter">
+      <h2>1. مقدمة عن Python</h2>
+      <p>Python هي لغة برمجة عالية المستوى وسهلة التعلم، تستخدم في تطوير التطبيقات، المواقع، الذكاء الاصطناعي، وتحليل البيانات.</p>
+      <pre>
+print("مرحبا بالعالم!")
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>2. المتغيرات وأنواع البيانات</h2>
+      <pre>
+# نص
+name = "أحمد"
+
+# رقم صحيح
+age = 20
+
+# رقم عشري
+height = 1.75
+
+# قيمة منطقية
+is_student = True
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>3. العمليات والدوال</h2>
+      <pre>
+def greet(person):
+    print("مرحبا " + person + "!")
+
+greet("أحمد")
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>4. التحكم في التدفق (الشروط والحلقات)</h2>
+      <pre>
+score = 80
+
+if score >= 50:
+    print("نجحت!")
+else:
+    print("لم تنجح")
+
+# حلقات
+for i in range(1, 6):
+    print("الرقم:", i)
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>5. القوائم والمصفوفات (Lists)</h2>
+      <pre>
+fruits = ["تفاح", "موز", "برتقال"]
+print(fruits[0])  # تفاح
+
+# إضافة عنصر
+fruits.append("مانجو")
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>6. القواميس (Dictionaries)</h2>
+      <pre>
+student = {
+    "name": "أحمد",
+    "age": 20,
+    "course": "Python"
+}
+
+print(student["name"])  # أحمد
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>7. الدوال المتقدمة</h2>
+      <pre>
+def calculate_area(radius):
+    return 3.14 * radius ** 2
+
+area = calculate_area(5)
+print(area)
+      </pre>
+    </div>
+
+    <div class="chapter">
+      <h2>8. مشاريع عملية</h2>
+      <p>مشاريع لتطبيق ما تعلمته:</p>
+      <ul>
+        <li>آلة حاسبة تفاعلية</li>
+        <li>برنامج لإدارة الطلاب</li>
+        <li>برنامج لتوليد كلمات مرور قوية</li>
+        <li>مشروع بسيط لتعلم التعامل مع الملفات</li>
+      </ul>
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  © <span id="fyear"></span> جميع الحقوق محفوظة لـ أدهم محمود
+</footer>
+
+<script>
+document.getElementById('fyear').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

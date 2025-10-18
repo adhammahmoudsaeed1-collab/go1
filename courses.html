@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>الدورات التعليمية - منصة البرمجة الشاملة</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-small">AK</div>
+      <div>
+        <div class="brand-title">منصة البرمجة الشاملة</div>
+        <div class="muted small">جميع الحقوق محفوظة لـ أدهم محمود</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="courses.html" class="active">الدورات</a>
+      <a href="projects.html">المشاريع</a>
+      <a href="tests.html">الاختبارات</a>
+      <a href="contact.html">تواصل معنا</a>
+      <a href="awareness.html">التوعية</a>
+      <a href="cybersecurity.html">الأمن السيبراني</a>
+      <a href="scientific_calculator.html">الآلة العلمية</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>كل الدورات التعليمية</h1>
+      <p class="muted">ابدأ رحلتك من الصفر إلى الاحتراف مع الدورات المفصلة المقدمة من <strong>أدهم محمود</strong>.</p>
+    </section>
+
+    <section class="grid-courses">
+      <div class="course-card">
+        <h2>كورس HTML</h2>
+        <p>تعلم أساسيات بناء صفحات الويب من الصفر، مع أمثلة عملية وشروحات مفصلة.</p>
+        <a href="html_course.html" class="btn">ابدأ الآن</a>
+      </div>
+
+      <div class="course-card">
+        <h2>كورس CSS</h2>
+        <p>اكتشف قوة تنسيق صفحات الويب بالألوان والتصميمات المتجاوبة والأنيميشن.</p>
+        <a href="css_course.html" class="btn">ابدأ الآن</a>
+      </div>
+
+      <div class="course-card">
+        <h2>كورس JavaScript</h2>
+        <p>تعلم كيف تضيف الذكاء والتفاعل لمواقعك بخطوات واضحة ومشاريع حقيقية.</p>
+        <a href="js_course.html" class="btn">ابدأ الآن</a>
+      </div>
+
+      <div class="course-card">
+        <h2>كورس Python</h2>
+        <p>ابدأ في عالم البرمجة الحقيقية وتعلم لغة بايثون بأسلوب سهل ومبسط.</p>
+        <a href="python_course.html" class="btn">ابدأ الآن</a>
+      </div>
+
+      <div class="course-card">
+        <h2>كورس PHP</h2>
+        <p>تعلّم كيف تبني مواقع ديناميكية كاملة وتربطها بقاعدة بيانات.</p>
+        <a href="php_course.html" class="btn">ابدأ الآن</a>
+      </div>
+
+      <div class="course-card">
+        <h2>قواعد البيانات</h2>
+        <p>فهم أساسي لآلية تخزين البيانات باستخدام MySQL وطرق الربط مع PHP.</p>
+        <a href="database_course.html" class="btn">ابدأ الآن</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © <span id="fyear"></span> جميع الحقوق محفوظة لـ أدهم محمود
+  </footer>
+
+  <script src="script.js"></script>
+  <script>document.getElementById('fyear').textContent = new Date().getFullYear();</script>
+</body>
+</html>
